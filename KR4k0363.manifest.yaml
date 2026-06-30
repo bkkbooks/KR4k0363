@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR4k0363/v1
+canonical_location: https://kanripo.org/bkk/KR4k0363/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 沈約晉書一卷
+  identifiers:
+    krp: KR4k0363
+  tags:
+    kr-categories: KR4k
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0363.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR4k0363_001.yaml
+    hash: sha256:200a866d61d2355f4c0964deb6eb931c77fda9df034c789ab012af278be71a16
+  markers:
+  - seq: 1
+    role: markers
+    filename: assets/KR4k0363_001.markers.yaml
+    hash: sha256:5a52c3b471db037ea8c86a4bef4ac1eaa7cd126517067a4110759cf4e9d0f7e9
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4k0363_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 147
+  label: 沈約晉書
+  type: section
+  level: 1
+hash: sha256:6f6e0e23ba143d819269b19b364331ef30c45673995100cafcc165deca87b1ed
