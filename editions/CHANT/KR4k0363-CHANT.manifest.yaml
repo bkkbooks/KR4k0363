@@ -21,7 +21,13 @@ assets:
   markers:
   - {seq: 1, role: markers, filename: assets/KR4k0363_001-CHANT.markers.yaml, hash: 'sha256:9684707931b010e88cbcce424a57a5dfa6ddda0ea68a97dbd3518e5e563b621f'}
 table_of_contents:
-- ref: {seq: 1, marker_id: KR4k0363_CHANT_001-1a.1-h, span: [body, 0, 147]}
+- ref:
+    seq: 1
+    marker_id: KR4k0363_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 147
   label: 沈約晉書
   type: section
   level: 1
